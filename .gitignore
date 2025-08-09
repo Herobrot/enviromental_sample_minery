@@ -1,0 +1,8 @@
+*.cfg
+/etc
+/include
+/Lib
+/Scripts
+/share
+/src/data
+*__pycache__
